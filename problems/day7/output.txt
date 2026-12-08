@@ -1,0 +1,1086 @@
+54
+676
+54
+547
+54
+502
+54
+485
+54
+476
+54
+468
+54
+459
+54
+456
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+455
+54
+676
+	At:      0
+	Between: 324
+	From:    305
+	Equals   47
+54
+547
+	At:      0
+	Between: 262
+	From:    244
+	Equals   41
+54
+502
+	At:      0
+	Between: 238
+	From:    224
+	Equals   40
+54
+485
+	At:      0
+	Between: 234
+	From:    212
+	Equals   39
+54
+476
+	At:      0
+	Between: 229
+	From:    209
+	Equals   38
+54
+468
+	At:      0
+	Between: 226
+	From:    204
+	Equals   38
+54
+459
+	At:      0
+	Between: 223
+	From:    199
+	Equals   37
+54
+456
+	At:      0
+	Between: 222
+	From:    197
+	Equals   37
+54
+455
+	At:      0
+	Between: 221
+	From:    197
+	Equals   37
+54
+455
+	At:      0
+	Between: 221
+	From:    197
+	Equals   37
+54
+455
+	At:      0
+	Between: 221
+	From:    197
+	Equals   37
+54
+455
+	At:      0
+	Between: 221
+	From:    197
+	Equals   37
+54
+455
+	At:      0
+	Between: 221
+	From:    197
+	Equals   37
+54
+455
+	At:      0
+	Between: 221
+	From:    197
+	Equals   37
+54
+455
+	At:      0
+	Between: 221
+	From:    197
+	Equals   37
+54
+455
+	At:      0
+	Between: 221
+	From:    197
+	Equals   37
+54
+455
+	At:      0
+	Between: 221
+	From:    197
+	Equals   37
+54
+455
+	At:      0
+	Between: 221
+	From:    197
+	Equals   37
+54
+455
+	At:      0
+	Between: 221
+	From:    197
+	Equals   37
+54
+455
+	At:      0
+	Between: 221
+	From:    197
+	Equals   37
+54
+455
+	At:      0
+	Between: 221
+	From:    197
+	Equals   37
+54
+455
+	At:      0
+	Between: 221
+	From:    197
+	Equals   37
+54
+455
+	At:      0
+	Between: 221
+	From:    197
+	Equals   37
+54
+455
+	At:      0
+	Between: 221
+	From:    197
+	Equals   37
+54
+455
+	At:      0
+	Between: 221
+	From:    197
+	Equals   37
+54
+455
+	At:      0
+	Between: 221
+	From:    197
+	Equals   37
+54
+455
+	At:      0
+	Between: 221
+	From:    197
+	Equals   37
+54
+455
+	At:      0
+	Between: 221
+	From:    197
+	Equals   37
+54
+455
+	At:      0
+	Between: 221
+	From:    197
+	Equals   37
+54
+455
+	At:      0
+	Between: 221
+	From:    197
+	Equals   37
+54
+455
+	At:      0
+	Between: 221
+	From:    197
+	Equals   37
+54
+455
+	At:      0
+	Between: 221
+	From:    197
+	Equals   37
+54
+455
+	At:      0
+	Between: 221
+	From:    197
+	Equals   37
+54
+455
+	At:      0
+	Between: 221
+	From:    197
+	Equals   37
+54
+455
+	At:      0
+	Between: 221
+	From:    197
+	Equals   37
+54
+455
+	At:      0
+	Between: 221
+	From:    197
+	Equals   37
+54
+455
+	At:      0
+	Between: 221
+	From:    197
+	Equals   37
+54
+455
+	At:      0
+	Between: 221
+	From:    197
+	Equals   37
+54
+455
+	At:      0
+	Between: 221
+	From:    197
+	Equals   37
+54
+455
+	At:      0
+	Between: 221
+	From:    197
+	Equals   37
+54
+455
+	At:      0
+	Between: 221
+	From:    197
+	Equals   37
+54
+455
+	At:      0
+	Between: 221
+	From:    197
+	Equals   37
+54
+455
+	At:      0
+	Between: 221
+	From:    197
+	Equals   37
+54
+455
+	At:      0
+	Between: 221
+	From:    197
+	Equals   37
+54
+455
+	At:      0
+	Between: 221
+	From:    197
+	Equals   37
+54
+455
+	At:      0
+	Between: 221
+	From:    197
+	Equals   37
+54
+455
+	At:      0
+	Between: 221
+	From:    197
+	Equals   37
+54
+455
+	At:      0
+	Between: 221
+	From:    197
+	Equals   37
+54
+455
+	At:      0
+	Between: 221
+	From:    197
+	Equals   37
+54
+455
+	At:      0
+	Between: 221
+	From:    197
+	Equals   37
+54
+455
+	At:      0
+	Between: 221
+	From:    197
+	Equals   37
+54
+455
+	At:      0
+	Between: 221
+	From:    197
+	Equals   37
+54
+455
+	At:      0
+	Between: 221
+	From:    197
+	Equals   37
+54
+455
+	At:      0
+	Between: 221
+	From:    197
+	Equals   37
+54
+455
+	At:      0
+	Between: 221
+	From:    197
+	Equals   37
+54
+455
+	At:      0
+	Between: 221
+	From:    197
+	Equals   37
+54
+455
+	At:      0
+	Between: 221
+	From:    197
+	Equals   37
+54
+455
+	At:      0
+	Between: 221
+	From:    197
+	Equals   37
+54
+455
+	At:      0
+	Between: 221
+	From:    197
+	Equals   37
+54
+455
+	At:      0
+	Between: 221
+	From:    197
+	Equals   37
+54
+455
+	At:      0
+	Between: 221
+	From:    197
+	Equals   37
+54
+455
+	At:      0
+	Between: 221
+	From:    197
+	Equals   37
+54
+455
+	At:      0
+	Between: 221
+	From:    197
+	Equals   37
+54
+455
+	At:      0
+	Between: 221
+	From:    197
+	Equals   37
+54
+455
+	At:      0
+	Between: 221
+	From:    197
+	Equals   37
+54
+455
+	At:      0
+	Between: 221
+	From:    197
+	Equals   37
+54
+455
+	At:      0
+	Between: 221
+	From:    197
+	Equals   37
+54
+455
+	At:      0
+	Between: 221
+	From:    197
+	Equals   37
+54
+455
+	At:      0
+	Between: 221
+	From:    197
+	Equals   37
+54
+455
+	At:      0
+	Between: 221
+	From:    197
+	Equals   37
+54
+455
+	At:      0
+	Between: 221
+	From:    197
+	Equals   37
+54
+455
+	At:      0
+	Between: 221
+	From:    197
+	Equals   37
+54
+455
+	At:      0
+	Between: 221
+	From:    197
+	Equals   37
+54
+455
+	At:      0
+	Between: 221
+	From:    197
+	Equals   37
+54
+455
+	At:      0
+	Between: 221
+	From:    197
+	Equals   37
+54
+455
+	At:      0
+	Between: 221
+	From:    197
+	Equals   37
+54
+455
+	At:      0
+	Between: 221
+	From:    197
+	Equals   37
+54
+455
+	At:      0
+	Between: 221
+	From:    197
+	Equals   37
+54
+455
+	At:      0
+	Between: 221
+	From:    197
+	Equals   37
+54
+455
+	At:      0
+	Between: 221
+	From:    197
+	Equals   37
+54
+455
+	At:      0
+	Between: 221
+	From:    197
+	Equals   37
+54
+455
+	At:      0
+	Between: 221
+	From:    197
+	Equals   37
+54
+455
+	At:      0
+	Between: 221
+	From:    197
+	Equals   37
+54
+455
+	At:      0
+	Between: 221
+	From:    197
+	Equals   37
+54
+455
+	At:      0
+	Between: 221
+	From:    197
+	Equals   37
+54
+455
+	At:      0
+	Between: 221
+	From:    197
+	Equals   37
+54
+455
+	At:      0
+	Between: 221
+	From:    197
+	Equals   37
+54
+455
+	At:      0
+	Between: 221
+	From:    197
+	Equals   37
+54
+455
+	At:      0
+	Between: 221
+	From:    197
+	Equals   37
+54
+455
+	At:      0
+	Between: 221
+	From:    197
+	Equals   37
+54
+455
+	At:      0
+	Between: 221
+	From:    197
+	Equals   37
+54
+455
+	At:      0
+	Between: 221
+	From:    197
+	Equals   37
+54
+455
+	At:      0
+	Between: 221
+	From:    197
+	Equals   37
+54
+455
+	At:      0
+	Between: 221
+	From:    197
+	Equals   37
+54
+455
+	At:      0
+	Between: 221
+	From:    197
+	Equals   37
+54
+455
+	At:      0
+	Between: 221
+	From:    197
+	Equals   37
+54
+455
+	At:      0
+	Between: 221
+	From:    197
+	Equals   37
+54
+455
+	At:      0
+	Between: 221
+	From:    197
+	Equals   37
+54
+455
+	At:      0
+	Between: 221
+	From:    197
+	Equals   37
+54
+455
+	At:      0
+	Between: 221
+	From:    197
+	Equals   37
+54
+455
+	At:      0
+	Between: 221
+	From:    197
+	Equals   37
+54
+455
+	At:      0
+	Between: 221
+	From:    197
+	Equals   37
+54
+455
+	At:      0
+	Between: 221
+	From:    197
+	Equals   37
+54
+455
+	At:      0
+	Between: 221
+	From:    197
+	Equals   37
+54
+455
+	At:      0
+	Between: 221
+	From:    197
+	Equals   37
+54
+455
+	At:      0
+	Between: 221
+	From:    197
+	Equals   37
+54
+455
+	At:      0
+	Between: 221
+	From:    197
+	Equals   37
+54
+455
+	At:      0
+	Between: 221
+	From:    197
+	Equals   37
+54
+455
+	At:      0
+	Between: 221
+	From:    197
+	Equals   37
+54
+455
+	At:      0
+	Between: 221
+	From:    197
+	Equals   37
+54
+455
+	At:      0
+	Between: 221
+	From:    197
+	Equals   37
+54
+455
+	At:      0
+	Between: 221
+	From:    197
+	Equals   37
+54
+455
+	At:      0
+	Between: 221
+	From:    197
+	Equals   37
+54
+455
+	At:      0
+	Between: 221
+	From:    197
+	Equals   37
+54
+455
+	At:      0
+	Between: 221
+	From:    197
+	Equals   37
+54
+455
+	At:      0
+	Between: 221
+	From:    197
+	Equals   37
+54
+455
+	At:      0
+	Between: 221
+	From:    197
+	Equals   37
+54
+455
+	At:      0
+	Between: 221
+	From:    197
+	Equals   37
+54
+455
+	At:      0
+	Between: 221
+	From:    197
+	Equals   37
