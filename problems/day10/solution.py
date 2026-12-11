@@ -1,8 +1,17 @@
-from typing import List, Tuple
+import heapq
+from typing import List, Tuple, Set
 from enum import Enum
 from copy import deepcopy
 from itertools import product
+from collections import deque
 from sys import argv
+import sys
+
+sys.setrecursionlimit(2000)
+
+
+def parse_grid(grid: List[str]) -> List[List[str]]:
+    return [list(row.strip()) for row in grid]
 
 def print_grid(grid: List[List[str]]):
     print()
@@ -14,19 +23,42 @@ def print_grid(grid: List[List[str]]):
     print("=" * len(grid[0]))
     print()
 
-def bound_check(n: Tuple[int, int], N: int, M: int) -> bool:
-    x, y = n
-    return 0 <= x and x < N and 0 <= y and y < M
+def print_grid_with_robots(grid: List[List[str]], robots: List[List[int]]):
+    print()
+    print("=" * len(grid[0]))
+    robots_set = {(robot[0], robot[1]) for robot in robots}
+    for i in range(len(grid)):
+        for j in range(len(grid[0])):
+            if (i, j) in robots_set:
+                print("@", end="")
+            else:
+                print(grid[i][j], end="")
+        print()
+    print("=" * len(grid[0]))
+    print()
 
 def block_check(n: Tuple[int, int], grid: List[List[str]]) -> bool:
     x, y = n
-    return (grid[x][y] != "#") and (grid[x][y] not in "@><v^")
+    return (grid[x][y] != "#")
 
 class Direction(Enum):
     UP = (-1, 0)
     RIGHT = (0, 1)
     DOWN = (1, 0)
     LEFT = (0, -1)
+
+def dir_letter(d: Direction):
+    match d:
+        case Direction.UP:
+            return "U"
+        case Direction.RIGHT:
+            return "R"
+        case Direction.DOWN:
+            return "D"
+        case Direction.LEFT:
+            return "L"
+
+
 
 def neg(d: Direction) -> Direction:
     match d:
@@ -39,125 +71,123 @@ def neg(d: Direction) -> Direction:
         case Direction.LEFT:
             return Direction.RIGHT
 
+def to_tuple(lst: List[List[int]]) -> Tuple[Tuple[int, ...], ...]:
+    return tuple(tuple(l) for l in lst)
 
-def shift(coord: Tuple[int, int], d: Direction, times: int = 1) -> Tuple[int, int]:
-    x, y = coord
+def command(
+    robots: Tuple[Tuple[int, int], ...],
+    d: Direction,
+    grid,
+) -> Tuple[Tuple[int, int], ...] | None:
     u, v = d.value
-    return x + u * times, y + v * times
-
-
-def step(grid, robot, d: Direction, N, M, step_ceil = None) -> int:
-    nd = neg(d)
-    result = 0
-    while True:
-        robot = shift(robot, d)
-        if block_check(robot, grid) and bound_check(robot, N, M):
-            result += 1
-            if step_ceil and result >= step_ceil:
-                return step_ceil
+    lst = []
+    for robot in robots:
+        x, y = robot[0] + u, robot[1] + v
+        if not block_check((x, y), grid):
+            lst.append((robot[0], robot[1]))
         else:
-            return result
-        if scan(robot, grid, M, M, [d, nd], 1):
-            return result
+            lst.append((x, y))
+    if robots == tuple(lst):
+        return None
+    return tuple(lst)
 
 
-def scan(robot, grid, N, M, exclude = None, step_ceil = None):
-    exclude = exclude or []
-    result = []
-    
-    ways = [(d, n) for d in Direction if d not in exclude and (n := step(grid, robot, d, N, M, step_ceil)) > 0]
-    return ways
+def solved(robots: Tuple[Tuple[int, int], ...], grid) -> bool:
+    for robot in robots:
+        i, j = robot
+        if grid[i][j] != "S":
+            return False
+    return True
 
-
-def dir_to_symbol(d: Direction) -> str:
-    match d:
-        case Direction.UP:
-            return "^"
-        case Direction.DOWN:
-            return "v"
-        case Direction.LEFT:
-            return "<"
-        case Direction.RIGHT:
-            return ">"
-
-def symbol_to_dir(s: str) -> Direction | None:
-    match s:
-        case "^":
-            return Direction.UP
-        case "v":
-            return Direction.DOWN
-        case ">":
-            return Direction.RIGHT
-        case "<":
-            return Direction.LEFT
-        case _:
-            return None
-
-def solve(grid, N = None, M = None, moves = 0) -> int | None:
-    N = N or len(grid)
-    M = M or len(grid[0])
+def get_ripples(grid: List[List[str]]) -> List[List[str | int]]:
+    N = len(grid)
+    M = len(grid[0])
+    ripples = [["-"] * M for i in range(N)]
+    q = deque()
+    cnt_hash = 0
+    cnt_all = 0
     for i in range(N):
         for j in range(M):
-            if grid[i][j] in "@><v^":
-                prev_dir = symbol_to_dir(grid[i][j])
-                if prev_dir:
-                    exclude = [neg(prev_dir)]
-                else:
-                    exclude = None
-                ways = scan((i, j), grid, N, M, exclude)
-                if len(ways) == 0:
-                    return None
-                for way in ways:
-                    d, n = way
-                    robot = shift((i,j), d, n)
-                    if grid[robot[0]][robot[1]] == "S":
-                        grid[i][j] = "."
-                        grid[robot[0]][robot[1]] = "#"
-                        moves += n
-                        result = solve(grid, N, M, moves)
-                        if not result:
-                            return None
-                        return result
-                if len(ways) == 1:
-                    d, n = ways[0]
-                    robot = shift((i, j), d, n)
-                    grid[i][j] = "."
-                    grid[robot[0]][robot[1]] = dir_to_symbol(d)
-                    moves += n
-                    result = solve(grid, N, M, moves)
-                    if result is None:
-                        dead_end = shift((i, j), d, 1)
-                        grid[dead_end[0]][dead_end[1]] = "#"
-                        return None
-                    else:
-                        return result
-                min_solution = None
-                for way in ways:
-                    grid_copy = deepcopy(grid)
-                    d, n = way
-                    robot = shift((i, j), d, n)
-                    grid_copy[i][j] = "."
-                    target = grid_copy[robot[0]][robot[1]]
-                    if target == "S":
-                        grid_copy[robot[0]][robot[1]] = "#"
-                    else:
-                        grid_copy[robot[0]][robot[1]] = dir_to_symbol(d) 
-                    moves_copy = moves + n
-                    result = solve(grid_copy, N, M, moves_copy)
-                    if result is None:
-                        dead_end = shift((i, j), d, 1)
-                        grid[dead_end[0]][dead_end[1]] = "#"
-                    else:
-                        if min_solution is None or result < min_solution:
-                            min_solution = result
-                return min_solution
-    return moves
+            if grid[i][j] == "S":
+                q.append(((i, j), 0))
+            elif grid[i][j] == "#":
+                ripples[i][j] = "#"
 
+    while q:
+        (i, j), r = q.popleft()
+        if ripples[i][j] == "-":
+            ripples[i][j] = r
+            if i+1 < N:
+                q.append(((i+1,j), r+1))
+            if i-1 >= 0:
+                q.append(((i-1,j), r+1))
+            if j+1 < M:
+                q.append(((i,j+1), r+1))
+            if j-1 >= 0:
+                q.append(((i,j-1), r+1))
 
+    return ripples
 
-def parse_grid(grid: List[str]) -> List[List[str]]:
-    return [list(row.strip()) for row in grid]
+def add_to_heap(
+    heap: list,
+    robots: Tuple[Tuple[int, int], ...],
+    grid: List[List[str]],
+    ripples: List[List[str | int]],
+    moves: int,
+    record: str,
+):
+    score = moves + max(
+        ripples[robot[0]][robot[1]] for robot in robots
+    )
+    heapq.heappush(heap, (score, robots, moves, record))
 
+def solve(
+    grid: List[List[str]],
+) -> int | None:
+    N = len(grid)
+    M = len(grid[0])
+
+    robots_lst = []
+    for i in range(N):
+        for j in range(M):
+            if grid[i][j] == "@":
+                robots_lst.append((i,j))
+                grid[i][j] = "x"
+    robots = tuple(robots_lst)
+
+    ripples = get_ripples(grid)
+
+    min_solution = None
+
+    heap = []
+    add_to_heap(heap, robots, grid, ripples, 0, "")
+
+    seen_state = {robots: 0}
+    
+    while heap:
+        score, robots, moves, record = heapq.heappop(heap)
+
+        if solved(robots, grid):
+            if not min_solution or min_solution > score:
+                min_solution = score
+            continue
+
+        for d in Direction:
+            rs = command(robots, d, grid)
+            new_record = record + dir_letter(d)
+
+            if not rs:
+                continue
+
+            if rs in seen_state and seen_state[rs] <= moves + 1:
+                continue
+            seen_state[rs] = moves + 1
+
+            if min_solution and (score >= min_solution):
+                continue
+            add_to_heap(heap, rs, grid, ripples, moves + 1, new_record)
+
+    return min_solution
 
 if __name__ == "__main__":
     test = len(argv) > 1 and argv[1] == "--test"
